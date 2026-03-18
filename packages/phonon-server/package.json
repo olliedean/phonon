@@ -1,0 +1,17 @@
+{
+  "name": "@phonon/phonon-server",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "dependencies": {
+    "fastify": "^5.8.2",
+    "pino": "^10.3.1",
+    "uWebSockets.js": "github:uNetworking/uWebSockets.js#v20.60.0"
+  },
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts"
+  }
+}

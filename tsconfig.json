@@ -1,0 +1,8 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/phonon-types" },
+    { "path": "packages/phonon-client" },
+    { "path": "packages/phonon-server" }
+  ]
+}
